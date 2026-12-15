@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Muhammad Nafis Nashrullah</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  html, body {
+    width: 100%;
+    background-color: #dbe4ea;
+    padding: 10px;
+  }
+
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* header & nav */
+  header {
+    background-color: #16324f;
+    color: #ffffff;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+    border: 1px solid #0e2338;
+  }
+
+  nav {
+    background-color: #16324f;
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #0e2338;
+  }
+
+  nav a {
+    margin-right: 24px;
+    font-size: 14px;
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  /* layout utama */
+  .main-content {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  article {
+    flex: 3;
+    background-color: #16324f;
+    color: #ffffff;
+    padding: 15px;
+    border: 1px solid #0e2338;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  section h3 {
+    text-transform: uppercase;
+    border-bottom: 1px solid #ffffff;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+
+  /* biodata */
+  .biodata {
+    display: flex;
+    gap: 24px;
+  }
+
+  .foto-diri {
+    width: 140px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+    background-color: #0e2338;
+  }
+
+  .data {
+    flex: 1;
+  }
+
+  .baris {
+    display: flex;
+    margin-bottom: 8px;
+  }
+
+  .label {
+    width: 150px;
+    font-weight: bold;
+  }
+
+  /* deskripsi */
+  section p {
+    margin-bottom: 12px;
+    text-align: justify;
+  }
+
+  section p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* video */
+  video {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 6px;
+    background-color: #0e2338;
+  }
+
+  /* unduhan */
+  .unduh {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .unduh:hover {
+    background-color: #ffffff;
+    color: #16324f;
+  }
+
+  /* aside: koleksi foto */
+  aside {
+    flex: 1;
+    background-color: #16324f;
+    color: #ffffff;
+    padding: 15px;
+    border: 1px solid #0e2338;
+  }
+
+  aside img {
+    display: block;
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+    background-color: #0e2338;
+    margin-bottom: 12px;
+  }
+
+  footer {
+    background-color: #0e2338;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    font-size: 13px;
+    border: 1px solid #0a1a2b;
+  }
+</style>
+</head>
+<body>
+  <div class="wrapper">
+
+    <header>
+      Profil Muhammad Nafis Nashrullah
+    </header>
+
+    <nav>
+      <a href="#biodata">Biodata</a>
+      <a href="#deskripsi">Deskripsi Diri</a>
+      <a href="#video">Video</a>
+      <a href="#unduhan">Unduhan</a>
+    </nav>
+
+    <div class="main-content">
+      <article>
+
+        <section id="biodata">
+          <h3>Biodata</h3>
+          <div class="biodata">
+            <img src="foto/foto_diri.jpg" alt="foto diri" class="foto-diri">
+            <div class="data">
+              <div class="baris"><span class="label">Nama Lengkap</span><span>Muhammad Nafis Nashrullah</span></div>
+              <div class="baris"><span class="label">NIM</span><span>0110226015</span></div>
+              <div class="baris"><span class="label">Rombel</span><span>[ISI NOMOR ROMBEL] (Jadwal Pagi)</span></div>
+              <div class="baris"><span class="label">Tempat, Tgl Lahir</span><span>Depok, 11 Februari 2008</span></div>
+              <div class="baris"><span class="label">Alamat</span><span>Depok, Jawa Barat</span></div>
+              <div class="baris"><span class="label">Email</span><span>nafisnashrullah@gmail.com</span></div>
+              <p style="margin-top:10px; font-weight:bold;">Minat &amp; Keahlian</p>
+              <ol style="margin-left:18px;">
+                <li>Olahraga</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section id="deskripsi">
+          <h3>Deskripsi Diri</h3>
+          <p>Saya Muhammad Nafis Nashrullah, lahir di Depok pada 11 Februari 2008. Saat ini saya berkuliah di STT Nurul Fikri pada program studi Teknik Informatika dan tergabung di Rombel [ISI NOMOR ROMBEL] jadwal pagi. Saya tertarik mempelajari pemrograman web dan desain antarmuka.</p>
+          <p>Di luar perkuliahan, saya menyukai olahraga sebagai kegiatan untuk menjaga kebugaran dan melatih kedisiplinan. Kegiatan ini juga menjadi cara saya untuk menyeimbangkan waktu belajar dengan aktivitas fisik.</p>
+        </section>
+
+        <section id="video">
+          <h3>Video</h3>
+          <video controls>
+            <source src="video/profil.mp4" type="video/mp4">
+            Browser Anda tidak mendukung pemutaran video.
+          </video>
+        </section>
+
+        <section id="unduhan">
+          <h3>Unduhan</h3>
+          <a href="dokumen/CV_Muhammad_Nafis_Nashrullah.pdf" download class="unduh">Unduh CV (PDF)</a>
+        </section>
+
+      </article>
+
+      <aside>
+        <h3 style="text-transform:uppercase; border-bottom:1px solid #ffffff; padding-bottom:6px; margin-bottom:10px;">Koleksi Foto</h3>
+        <img src="foto/foto_diri.jpg" alt="koleksi foto 1">
+        <img src="foto/foto_diri.jpg" alt="koleksi foto 2">
+        <img src="foto/foto_diri.jpg" alt="koleksi foto 3">
+        <img src="foto/foto_diri.jpg" alt="koleksi foto 4">
+      </aside>
+    </div>
+
+    <footer>
+      Muhammad Nafis Nashrullah
+    </footer>
+
+  </div>
+</body>
+</html>
